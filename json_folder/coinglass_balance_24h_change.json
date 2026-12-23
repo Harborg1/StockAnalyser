@@ -3068,5 +3068,11 @@
         "Volume Percentage Change (24h)": "-1.26%",
         "24h Long/Short Ratio": "49.05/50.95%",
         "Total bitcoin": "2,673,097.60"
+    },
+    {
+        "timestamp": "2026-12-23 17:32:46",
+        "Volume Percentage Change (24h)": "+31.20%",
+        "24h Long/Short Ratio": "51.21/48.79%",
+        "Total bitcoin": "2,633,173.13"
     }
 ]
